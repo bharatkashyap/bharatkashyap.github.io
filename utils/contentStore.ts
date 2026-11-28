@@ -63,7 +63,7 @@ export const content = {
         en: 'I was driven by the curiosity to experience life on the other end of the spectrum (in more ways than one) and thus have, as of writing, moved to Bangkok to work at Agoda. I can confirm that browsing through hotel, activity and flight listings while working is a nice escape from what many warned me would be the drudgery of corporate life.',
       },
       {
-        en: 'I have worked quite a bit with an organisation called <a href="https://ispirt.in" target="_blank" class="link">iSPIRT</a> which is trying to bring about orbital shifts in Indian society. This is a <a href="https://www.ted.com/talks/brian_little_who_are_you_really_the_puzzle_of_personality" target="_blank" class="link">core project</a>.',
+        en: 'On the side, I have worked quite a bit with an organisation called <a href="https://ispirt.in" target="_blank" class="link">iSPIRT</a> which is trying to bring about orbital shifts in Indian society. This is a <a href="https://www.ted.com/talks/brian_little_who_are_you_really_the_puzzle_of_personality" target="_blank" class="link">core project</a>.',
       },
     ],
   },
