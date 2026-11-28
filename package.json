@@ -10,18 +10,18 @@
     "build:demos": "vite build --config vite.demos.config.js"
   },
   "devDependencies": {
-    "@nuxt/content": "latest",
+    "@nuxt/content": "^3.17.0",
     "@nuxt/devtools": "latest",
-    "@nuxt/image": "^1.11.0",
     "@nuxtjs/tailwindcss": "7.0.0-beta.1",
     "@tailwindcss/postcss": "^4.3.3",
     "@vitejs/plugin-react": "^5.2.0",
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.7.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "tailwindcss": "^4.3.3",
-    "vite": "^7.3.6",
-    "vue": "latest",
+    "tiny-open": "^1.3.0",
+    "vite": "^7.3.8",
+    "vue": "^3.5.46",
     "zustand": "^5.0.15"
   },
   "dependencies": {

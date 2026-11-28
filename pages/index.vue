@@ -28,8 +28,8 @@
       </figure>
       <span
         class="text-xl text-gray-600 dark:text-zinc-300 my-5 border-l-4 border-gray-300 dark:border-gray-600 pl-4 crimson-text"
+        v-html="content.about.tldr[locale]"
       >
-        {{ content.about.tldr[locale] }}
       </span>
       <!-- eslint-disable vue/no-v-html -->
       <span

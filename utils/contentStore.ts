@@ -38,7 +38,7 @@ export const content = {
   },
   about: {
     tldr: {
-      en: "I'm a software engineer writing TypeScript and building tools for the web. I am interested in technology and societal improvement. I am curious about most things in the world, which compels me to travel extensively and write about it sometimes. Grateful for early failure.",
+      en: "I'm a software engineer writing <s>TypeScript/Kotlin/Python</s> mostly English now and building software for people to solve their problems with. I am interested in technology and societal improvement. I am curious about most things in the world, which compels me to travel extensively and write about it sometimes. Grateful for early failure.",
     },
     more: [
       {
@@ -57,13 +57,13 @@ export const content = {
         en: 'My work with open-source coupled with a desire to separate work and play got me an offer to work full-time for an open-source company whose projects I had been using for many years.',
       },
       {
-        en: 'On the side, I work with an organisation called <a href="https://ispirt.in" target="_blank" class="link">iSPIRT</a> which is trying to bring about orbital shifts in Indian society. This is a <a href="https://www.ted.com/talks/brian_little_who_are_you_really_the_puzzle_of_personality" target="_blank" class="link">core project</a>.',
-      },
-      {
         en: 'For almost four years, I worked at MUI to build with and learn from some of the great open-source developers of the world. I also got to travel a fair bit because of the remote nature of the job of which I am still trying to write about <a href="https://auraq.bharatk.in/" target="_blank" class="link">here</a>.',
       },
       {
         en: 'I was driven by the curiosity to experience life on the other end of the spectrum (in more ways than one) and thus have, as of writing, moved to Bangkok to work at Agoda. I can confirm that browsing through hotel, activity and flight listings while working is a nice escape from what many warned me would be the drudgery of corporate life.',
+      },
+      {
+        en: 'I have worked quite a bit with an organisation called <a href="https://ispirt.in" target="_blank" class="link">iSPIRT</a> which is trying to bring about orbital shifts in Indian society. This is a <a href="https://www.ted.com/talks/brian_little_who_are_you_really_the_puzzle_of_personality" target="_blank" class="link">core project</a>.',
       },
     ],
   },
